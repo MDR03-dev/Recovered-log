@@ -1,0 +1,53 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+export default function App() {
+  return (
+    <div className="min-h-screen bg-[#fcfcfc] text-neutral-900 font-mono p-4 sm:p-8 md:p-12 text-sm sm:text-base leading-relaxed">
+      <div className="max-w-4xl mx-auto">
+        <div className="mb-8 text-neutral-400 border-b border-neutral-200 pb-2 flex justify-between">
+          <span>log_recovery_tool_v2.4</span>
+          <span>[DELETED_DATA_RECOVERED]</span>
+        </div>
+
+        <div className="whitespace-pre-wrap space-y-6">
+          <div>
+            <span className="font-semibold text-neutral-600">Isabella, 17.06, 21:42</span>
+            <br />
+            been thinking about what you told me last time, about tomorrow's meeting
+          </div>
+
+          <div>
+            <span className="font-semibold text-neutral-600">David, 17.06, 21:58</span>
+            <br />
+            yeah, things have been pretty tense lately
+          </div>
+
+          <div>
+            <span className="font-semibold text-neutral-600">Isabella, 17.06, 22:03</span>
+            <br />
+            well, i think it wouldn't hurt to take a look at those plans, so we know what to expect this year too
+          </div>
+
+          <div>
+            <span className="font-semibold text-neutral-600">David, 18.06, 09:14</span>
+            <br />
+            i don't know isa, doesn't feel right going through that stuff
+          </div>
+
+          <div>
+            <span className="font-semibold text-neutral-600">Isabella, 18.06, 09:31</span>
+            <br />
+            it's nothing, we're just looking
+          </div>
+        </div>
+        
+        <div className="mt-12 text-neutral-400 border-t border-neutral-200 pt-2 text-xs">
+          EOF_REACHED
+        </div>
+      </div>
+    </div>
+  );
+}
